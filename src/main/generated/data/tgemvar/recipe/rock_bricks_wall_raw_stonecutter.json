@@ -1,7 +1,7 @@
 {
   "type": "minecraft:stonecutting",
   "ingredient": {
-    "item": "minecraft:dripstone_block"
+    "item": "cobblemon:rock_gem_block"
   },
   "result": {
     "count": 1,

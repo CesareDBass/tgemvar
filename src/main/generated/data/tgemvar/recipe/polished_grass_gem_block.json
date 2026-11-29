@@ -3,7 +3,7 @@
   "category": "building",
   "key": {
     "B": {
-      "item": "minecraft:fern"
+      "item": "cobblemon:grass_gem_block"
     }
   },
   "pattern": [

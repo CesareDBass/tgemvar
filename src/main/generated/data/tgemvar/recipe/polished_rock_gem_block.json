@@ -3,7 +3,7 @@
   "category": "building",
   "key": {
     "B": {
-      "item": "minecraft:dripstone_block"
+      "item": "cobblemon:rock_gem_block"
     }
   },
   "pattern": [

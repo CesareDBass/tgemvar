@@ -1,7 +1,7 @@
 {
   "type": "minecraft:stonecutting",
   "ingredient": {
-    "item": "minecraft:ice"
+    "item": "cobblemon:ice_gem_block"
   },
   "result": {
     "count": 1,

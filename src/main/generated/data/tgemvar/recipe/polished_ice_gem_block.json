@@ -3,7 +3,7 @@
   "category": "building",
   "key": {
     "B": {
-      "item": "minecraft:ice"
+      "item": "cobblemon:ice_gem_block"
     }
   },
   "pattern": [

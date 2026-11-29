@@ -3,7 +3,7 @@
   "category": "building",
   "key": {
     "B": {
-      "item": "minecraft:dirt"
+      "item": "cobblemon:ground_gem_block"
     }
   },
   "pattern": [

@@ -1,11 +1,11 @@
 {
   "parent": "minecraft:recipes/root",
   "criteria": {
-    "has_fern": {
+    "has_grass_gem_block": {
       "conditions": {
         "items": [
           {
-            "items": "minecraft:fern"
+            "items": "cobblemon:grass_gem_block"
           }
         ]
       },
@@ -21,7 +21,7 @@
   "requirements": [
     [
       "has_the_recipe",
-      "has_fern"
+      "has_grass_gem_block"
     ]
   ],
   "rewards": {

@@ -3,7 +3,7 @@
   "category": "building",
   "key": {
     "B": {
-      "item": "minecraft:calcite"
+      "item": "cobblemon:normal_gem_block"
     }
   },
   "pattern": [

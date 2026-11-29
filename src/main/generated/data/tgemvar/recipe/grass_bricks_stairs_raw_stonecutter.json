@@ -1,7 +1,7 @@
 {
   "type": "minecraft:stonecutting",
   "ingredient": {
-    "item": "minecraft:fern"
+    "item": "cobblemon:grass_gem_block"
   },
   "result": {
     "count": 1,

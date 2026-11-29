@@ -1,7 +1,7 @@
 {
   "type": "minecraft:stonecutting",
   "ingredient": {
-    "item": "minecraft:red_mushroom"
+    "item": "cobblemon:poison_gem_block"
   },
   "result": {
     "count": 1,

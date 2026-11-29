@@ -1,7 +1,7 @@
 {
   "type": "minecraft:stonecutting",
   "ingredient": {
-    "item": "minecraft:dirt"
+    "item": "cobblemon:ground_gem_block"
   },
   "result": {
     "count": 2,

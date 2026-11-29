@@ -1,11 +1,11 @@
 {
   "parent": "minecraft:recipes/root",
   "criteria": {
-    "has_chorus_plant": {
+    "has_psychic_gem_block": {
       "conditions": {
         "items": [
           {
-            "items": "minecraft:chorus_plant"
+            "items": "cobblemon:psychic_gem_block"
           }
         ]
       },
@@ -21,7 +21,7 @@
   "requirements": [
     [
       "has_the_recipe",
-      "has_chorus_plant"
+      "has_psychic_gem_block"
     ]
   ],
   "rewards": {

@@ -7,11 +7,11 @@
       },
       "trigger": "minecraft:recipe_unlocked"
     },
-    "has_tube_coral_block": {
+    "has_water_gem_block": {
       "conditions": {
         "items": [
           {
-            "items": "minecraft:tube_coral_block"
+            "items": "cobblemon:water_gem_block"
           }
         ]
       },
@@ -21,7 +21,7 @@
   "requirements": [
     [
       "has_the_recipe",
-      "has_tube_coral_block"
+      "has_water_gem_block"
     ]
   ],
   "rewards": {
