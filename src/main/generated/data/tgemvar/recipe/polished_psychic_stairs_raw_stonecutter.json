@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "minecraft:chorus_plant"
+  },
+  "result": {
+    "count": 1,
+    "id": "tgemvar:polished_psychic_gem_stairs"
+  }
+}

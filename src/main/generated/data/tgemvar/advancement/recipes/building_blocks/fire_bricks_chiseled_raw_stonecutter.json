@@ -1,11 +1,11 @@
 {
   "parent": "minecraft:recipes/root",
   "criteria": {
-    "has_fire_charge": {
+    "has_fire_gem_block": {
       "conditions": {
         "items": [
           {
-            "items": "minecraft:fire_charge"
+            "items": "cobblemon:fire_gem_block"
           }
         ]
       },
@@ -21,7 +21,7 @@
   "requirements": [
     [
       "has_the_recipe",
-      "has_fire_charge"
+      "has_fire_gem_block"
     ]
   ],
   "rewards": {

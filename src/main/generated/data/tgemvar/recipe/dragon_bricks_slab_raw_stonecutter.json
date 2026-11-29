@@ -1,7 +1,7 @@
 {
   "type": "minecraft:stonecutting",
   "ingredient": {
-    "item": "minecraft:dragon_egg"
+    "item": "cobblemon:dragon_gem_block"
   },
   "result": {
     "count": 2,

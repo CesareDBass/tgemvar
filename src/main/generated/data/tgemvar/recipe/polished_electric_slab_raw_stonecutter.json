@@ -1,7 +1,7 @@
 {
   "type": "minecraft:stonecutting",
   "ingredient": {
-    "item": "minecraft:copper_bulb"
+    "item": "cobblemon:electric_gem_block"
   },
   "result": {
     "count": 2,

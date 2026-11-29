@@ -3,7 +3,7 @@
   "category": "blocks",
   "cookingtime": 200,
   "experience": 0.1,
-  "group": "smooth_electric_gem_block",
+  "group": "smooth_flying_gem_block",
   "ingredient": {
     "item": "tgemvar:polished_flying_gem_block"
   },

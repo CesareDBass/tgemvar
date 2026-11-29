@@ -3,7 +3,7 @@
   "category": "building",
   "key": {
     "B": {
-      "item": "minecraft:copper_bulb"
+      "item": "cobblemon:electric_gem_block"
     }
   },
   "pattern": [

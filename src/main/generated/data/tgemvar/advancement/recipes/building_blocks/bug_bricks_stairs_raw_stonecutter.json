@@ -1,11 +1,11 @@
 {
   "parent": "minecraft:recipes/root",
   "criteria": {
-    "has_cobweb": {
+    "has_bug_gem_block": {
       "conditions": {
         "items": [
           {
-            "items": "minecraft:cobweb"
+            "items": "cobblemon:bug_gem_block"
           }
         ]
       },
@@ -21,7 +21,7 @@
   "requirements": [
     [
       "has_the_recipe",
-      "has_cobweb"
+      "has_bug_gem_block"
     ]
   ],
   "rewards": {

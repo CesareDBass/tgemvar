@@ -1,7 +1,7 @@
 {
   "parent": "minecraft:recipes/root",
   "criteria": {
-    "has_cobweb": {
+    "has_bug_gem_block": {
       "conditions": {
         "items": [
           {

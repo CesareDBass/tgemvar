@@ -1,7 +1,7 @@
 {
   "type": "minecraft:stonecutting",
   "ingredient": {
-    "item": "minecraft:feather"
+    "item": "cobblemon:flying_gem_block"
   },
   "result": {
     "count": 1,

@@ -1,7 +1,7 @@
 {
   "type": "minecraft:stonecutting",
   "ingredient": {
-    "item": "minecraft:cobweb"
+    "item": "cobblemon:bug_gem_block"
   },
   "result": {
     "count": 1,

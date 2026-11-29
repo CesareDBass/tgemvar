@@ -3,7 +3,7 @@
   "category": "building",
   "key": {
     "B": {
-      "item": "minecraft:fire_charge"
+      "item": "cobblemon:fire_gem_block"
     }
   },
   "pattern": [

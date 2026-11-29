@@ -1,7 +1,7 @@
 {
   "type": "minecraft:stonecutting",
   "ingredient": {
-    "item": "minecraft:echo_shard"
+    "item": "cobblemon:dark_gem_block"
   },
   "result": {
     "count": 1,

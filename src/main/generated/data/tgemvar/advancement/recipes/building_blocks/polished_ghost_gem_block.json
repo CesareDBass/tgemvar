@@ -1,11 +1,11 @@
 {
   "parent": "minecraft:recipes/root",
   "criteria": {
-    "has_soul_soil": {
+    "has_ghost_gem_block": {
       "conditions": {
         "items": [
           {
-            "items": "minecraft:soul_soil"
+            "items": "cobblemon:ghost_gem_block"
           }
         ]
       },
@@ -21,7 +21,7 @@
   "requirements": [
     [
       "has_the_recipe",
-      "has_soul_soil"
+      "has_ghost_gem_block"
     ]
   ],
   "rewards": {

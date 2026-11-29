@@ -1,7 +1,7 @@
 {
   "type": "minecraft:stonecutting",
   "ingredient": {
-    "item": "minecraft:soul_soil"
+    "item": "cobblemon:ghost_gem_block"
   },
   "result": {
     "count": 2,

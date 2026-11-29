@@ -1,11 +1,11 @@
 {
   "parent": "minecraft:recipes/root",
   "criteria": {
-    "has_echo_shard": {
+    "has_dark_gem_block": {
       "conditions": {
         "items": [
           {
-            "items": "minecraft:echo_shard"
+            "items": "cobblemon:dark_gem_block"
           }
         ]
       },
@@ -21,7 +21,7 @@
   "requirements": [
     [
       "has_the_recipe",
-      "has_echo_shard"
+      "has_dark_gem_block"
     ]
   ],
   "rewards": {
